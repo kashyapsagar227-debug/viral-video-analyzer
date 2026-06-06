@@ -1,0 +1,5 @@
+
+{
+  "name": "Viral Video Analyzer",
+  "description": "Upload a video and optional audio to analyze its viral potential. The app uses AI to explain why the content might go viral and generates a new, optimized transcript to boost engagement."
+}
